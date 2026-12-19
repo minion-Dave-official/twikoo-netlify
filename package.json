@@ -3,6 +3,6 @@
     "twikoo-netlify": "1.6.40"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=18"
   }
 }
